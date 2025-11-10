@@ -1,3 +1,5 @@
+from cmu_graphics import *
+
 # The if and elif will call the functions and properties for each time of day and status
 # On mouse press will open a lable that says something abou the time of day you will be going to
 # On mouse release will change the day
@@ -194,3 +196,5 @@ def onMouseRelease(mouseX,mouseY):
             Pictureframes (False)
             Picturewait (False)
             Picturefill (False)
+
+cmu_graphics.run()
